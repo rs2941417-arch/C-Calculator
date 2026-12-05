@@ -1,54 +1,81 @@
-C-Calculator 🧮
+🧮 C + Web Calculator
 
-A function-based advanced calculator developed using C programming.
+A modern calculator project built using C, HTML, CSS, and JavaScript.
 
-📌 About Project
+🚀 About the Project
 
-C-Calculator is a menu-driven calculator that performs basic and mathematical operations using user-defined functions.
+This project combines a traditional C language calculator with a modern web-based calculator interface.
+
+The goal is to practice programming fundamentals and frontend web development.
 
 ✨ Features
 
-- Addition
-- Subtraction
-- Multiplication
-- Division
-- Modulus
-- Percentage Calculation
-- Average Calculation
-- Factorial
+- Basic Arithmetic Operations
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Clear Button
+- Modern Dark UI
+- 3D Button Effects
+- Responsive Design
+- Custom Profile Photo Upload
 
 🛠️ Technologies Used
 
-- C Programming
-- GCC Compiler
-- Visual Studio Code
+Technology| Purpose
+C| Console Calculator
+HTML5| Web Structure
+CSS3| UI Design and Styling
+JavaScript| Calculator Functionality
 
-🚀 How to Run
+📁 Project Structure
 
-1. Clone this repository:
-   
-   git clone https://github.com/rs2941417-arch/C-Calculator.git
+C-Calculator/
+├── calculator.c
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 
-2. Open the project folder.
+💻 How to Run
 
-3. Compile the program:
-   
-   gcc Calculator.c -o Calculator
+C Calculator
 
-4. Run the program:
-   
-   ./Calculator
-   
-   On Windows:
-   
-   .\Calculator.exe
+1. Open "calculator.c" in VS Code.
+2. Compile the program using GCC.
+3. Run the generated executable.
+
+Web Calculator
+
+1. Open "index.html" in your browser.
+2. Or use VS Code Live Server.
+3. Start calculating!
+
+🎯 Learning Objectives
+
+- C Programming Fundamentals
+- HTML Page Structure
+- CSS Styling and Animations
+- JavaScript DOM Manipulation
+- Git and GitHub
+
+🔮 Future Improvements
+
+- Scientific Calculator
+- Calculation History
+- Percentage Support
+- C Backend Integration
+- Data Storage
 
 👨‍💻 Author
 
 Rajesh Saini
 
-GitHub: https://github.com/rs2941417-arch
+B.Tech Student | Electronics & Biomedical Engineering
 
-📄 License
+GitHub: "rs2941417-arch" (https://github.com/rs2941417-arch)
 
-This project is open-source and available for learning and educational purposes.
+---
+
+⭐ If you like this project, consider giving it a star!
